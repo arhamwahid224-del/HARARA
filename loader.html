@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading - HARARA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #071A2E;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        .loader-container {
+            text-align: center;
+            position: relative;
+        }
+
+        .loader-ring {
+            width: 120px;
+            height: 120px;
+            position: relative;
+            margin: 0 auto 40px;
+        }
+
+        .loader-ring svg {
+            width: 100%;
+            height: 100%;
+            animation: rotate 2s linear infinite;
+        }
+
+        .loader-ring circle {
+            fill: none;
+            stroke-width: 3;
+            stroke-linecap: round;
+            transform-origin: center;
+        }
+
+        .loader-ring .ring-bg {
+            stroke: rgba(255, 255, 255, 0.1);
+        }
+
+        .loader-ring .ring-progress {
+            stroke: url(#gradient);
+            stroke-dasharray: 283;
+            stroke-dashoffset: 283;
+            animation: progress 2s ease-in-out infinite;
+        }
+
+        .loader-heat-wave {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+        }
+
+        .heat-wave {
+            position: absolute;
+            border-radius: 50%;
+            border: 2px solid rgba(255, 122, 0, 0.3);
+            animation: wave 3s ease-out infinite;
+        }
+
+        .heat-wave:nth-child(1) {
+            width: 100%;
+            height: 100%;
+            animation-delay: 0s;
+        }
+
+        .heat-wave:nth-child(2) {
+            width: 80%;
+            height: 80%;
+            top: 10%;
+            left: 10%;
+            animation-delay: 0.5s;
+        }
+
+        .heat-wave:nth-child(3) {
+            width: 60%;
+            height: 60%;
+            top: 20%;
+            left: 20%;
+            animation-delay: 1s;
+        }
+
+        .loader-logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #FF7A00 0%, #FF4B3E 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 16px;
+            letter-spacing: 0.1em;
+        }
+
+        .loader-text {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.875rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+        }
+
+        .loader-dots {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 24px;
+        }
+
+        .loader-dot {
+            width: 8px;
+            height: 8px;
+            background: linear-gradient(135deg, #FF7A00 0%, #FF4B3E 100%);
+            border-radius: 50%;
+            animation: dot 1.4s ease-in-out infinite;
+        }
+
+        .loader-dot:nth-child(1) {
+            animation-delay: 0s;
+        }
+
+        .loader-dot:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .loader-dot:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes progress {
+            0% {
+                stroke-dashoffset: 283;
+            }
+            50% {
+                stroke-dashoffset: 70;
+            }
+            100% {
+                stroke-dashoffset: 283;
+            }
+        }
+
+        @keyframes wave {
+            0% {
+                transform: scale(1);
+                opacity: 0.6;
+            }
+            100% {
+                transform: scale(2);
+                opacity: 0;
+            }
+        }
+
+        @keyframes dot {
+            0%, 80%, 100% {
+                transform: scale(0.6);
+                opacity: 0.4;
+            }
+            40% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="loader-container">
+        <div class="loader-heat-wave">
+            <div class="heat-wave"></div>
+            <div class="heat-wave"></div>
+            <div class="heat-wave"></div>
+        </div>
+        <div class="loader-ring">
+            <svg viewBox="0 0 100 100">
+                <defs>
+                    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#FF7A00"/>
+                        <stop offset="100%" stop-color="#FF4B3E"/>
+                    </linearGradient>
+                </defs>
+                <circle class="ring-bg" cx="50" cy="50" r="45"/>
+                <circle class="ring-progress" cx="50" cy="50" r="45"/>
+            </svg>
+        </div>
+        <div class="loader-logo">HARARA</div>
+        <div class="loader-text">Loading Experience</div>
+        <div class="loader-dots">
+            <div class="loader-dot"></div>
+            <div class="loader-dot"></div>
+            <div class="loader-dot"></div>
+        </div>
+    </div>
+
+    <script>
+        // Simulate loading and redirect
+        setTimeout(() => {
+            window.location.href = 'index.html';
+        }, 2500);
+    </script>
+</body>
+</html>

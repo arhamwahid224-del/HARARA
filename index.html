@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Transforming real-time weather data into personalized life-saving heat guidance.">
+    <meta name="theme-color" content="#071A2E">
+    <title>HARARA | Heat Awareness, Risk Alert & Response App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Skip to Content for Accessibility -->
+    <a href="#main-content" class="skip-to-content" tabindex="0">Skip to main content</a>
+    
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" aria-hidden="true" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+    
+    <!-- Noise Texture Overlay -->
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="HARARA Home">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 9a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/>
+                    <path d="M12 3v1"/>
+                    <path d="M12 20v1"/>
+                    <path d="M3 12h1"/>
+                    <path d="M20 12h1"/>
+                    <path d="M5.6 5.6l.7.7"/>
+                    <path d="M17.7 17.7l.7.7"/>
+                    <path d="M5.6 18.4l.7-.7"/>
+                    <path d="M17.7 6.3l.7-.7"/>
+                </svg>
+                <span class="logo-text">HARARA</span>
+            </a>
+            <ul class="nav-links" role="menubar">
+                <li role="none"><a href="#home" class="nav-link" role="menuitem"><span class="nav-text">Home</span></a></li>
+                <li role="none"><a href="#problem" class="nav-link" role="menuitem"><span class="nav-text">Problem</span></a></li>
+                <li role="none"><a href="#features" class="nav-link" role="menuitem"><span class="nav-text">Features</span></a></li>
+                <li role="none"><a href="#how-it-works" class="nav-link" role="menuitem"><span class="nav-text">How It Works</span></a></li>
+                <li role="none"><a href="#demo" class="nav-link" role="menuitem"><span class="nav-text">Demo</span></a></li>
+                <li role="none"><a href="#future" class="nav-link" role="menuitem"><span class="nav-text">Future</span></a></li>
+                <li role="none"><a href="#contact" class="nav-link" role="menuitem"><span class="nav-text">Contact</span></a></li>
+            </ul>
+            <a href="#demo" class="cta-button" aria-label="Try the demo">
+                <span class="cta-text">Try Demo</span>
+                <svg class="cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14"/>
+                    <path d="M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+        <div class="hero-background" aria-hidden="true">
+            <div class="heat-wave-distortion"></div>
+            <div class="gradient-blob blob-1"></div>
+            <div class="gradient-blob blob-2"></div>
+            <div class="gradient-blob blob-3"></div>
+            <div class="particles"></div>
+            <div class="light-rays"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-container" id="main-content" tabindex="-1">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                    </svg>
+                    <span>Revolutionary Heat Safety</span>
+                </div>
+                <h1 class="hero-title" id="hero-title">
+                    <span class="title-main">HARARA</span>
+                    <span class="title-subtitle">Heat Awareness, Risk Alert & Response App</span>
+                </h1>
+                <p class="hero-description">
+                    Transforming real-time weather data into personalized life-saving heat guidance through intelligent AI-powered analysis.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#features" class="btn btn-primary">
+                        <span class="btn-text">Explore Features</span>
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </a>
+                    <a href="#demo" class="btn btn-secondary">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <polygon points="5 3 19 12 5 21 5 3"/>
+                        </svg>
+                        <span class="btn-text">Live Prototype</span>
+                    </a>
+                </div>
+                <div class="hero-stats" role="list" aria-label="Key statistics">
+                    <div class="stat-item" role="listitem">
+                        <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M12 3v1M12 20v1M3 12h1M20 12h1M5.6 5.6l.7.7M17.7 17.7l.7.7M5.6 18.4l.7-.7M17.7 6.3l.7-.7"/>
+                            <circle cx="12" cy="12" r="5"/>
+                        </svg>
+                        <span class="stat-number" data-target="50">0</span>
+                        <span class="stat-unit">°C+</span>
+                        <span class="stat-label">Extreme Summer Temperature</span>
+                    </div>
+                    <div class="stat-item" role="listitem">
+                        <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                        <span class="stat-number" data-target="100">0</span>
+                        <span class="stat-unit">%</span>
+                        <span class="stat-label">Personalized Guidance</span>
+                    </div>
+                    <div class="stat-item" role="listitem">
+                        <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                        <span class="stat-number" data-target="24">0</span>
+                        <span class="stat-unit">/7</span>
+                        <span class="stat-label">Monitoring</span>
+                    </div>
+                    <div class="stat-item" role="listitem">
+                        <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                        <span class="stat-label">Real-Time Alerts</span>
+                        <div class="stat-indicator">
+                            <span class="indicator-dot" aria-hidden="true"></span>
+                            <span class="indicator-text">Active</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <div class="phone-mockup">
+                    <div class="phone-frame">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <div class="app-header">
+                                <span class="app-time">12:45</span>
+                                <div class="app-status">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 9a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/>
+                                        <path d="M12 3v1"/>
+                                        <path d="M12 20v1"/>
+                                        <path d="M3 12h1"/>
+                                        <path d="M20 12h1"/>
+                                    </svg>
+                                    <span>HARARA</span>
+                                </div>
+                            </div>
+                            <div class="app-content">
+                                <div class="heat-index-display">
+                                    <div class="heat-value">42°</div>
+                                    <div class="heat-label">Heat Index</div>
+                                    <div class="heat-status danger">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                                            <line x1="12" y1="9" x2="12" y2="13"/>
+                                            <line x1="12" y1="17" x2="12.01" y2="17"/>
+                                        </svg>
+                                        <span>Extreme Risk</span>
+                                    </div>
+                                </div>
+                                <div class="app-cards">
+                                    <div class="mini-card">
+                                        <svg class="mini-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+                                        </svg>
+                                        <span class="mini-label">Hydration</span>
+                                        <span class="mini-value">Due in 15m</span>
+                                    </div>
+                                    <div class="mini-card">
+                                        <svg class="mini-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                            <circle cx="12" cy="10" r="3"/>
+                                        </svg>
+                                        <span class="mini-label">Location</span>
+                                        <span class="mini-value">Outdoor</span>
+                                    </div>
+                                </div>
+                                <div class="alert-banner">
+                                    <svg class="alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                                        <line x1="12" y1="9" x2="12" y2="13"/>
+                                        <line x1="12" y1="17" x2="12.01" y2="17"/>
+                                    </svg>
+                                    <span class="alert-text">Take shelter immediately</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="phone-reflection"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section id="problem" class="problem">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why HARARA Exists</h2>
+                <p class="section-subtitle">The growing threat of extreme heat requires intelligent solutions</p>
+            </div>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"/>
+                            <line x1="12" y1="1" x2="12" y2="3"/>
+                            <line x1="12" y1="21" x2="12" y2="23"/>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                            <line x1="1" y1="12" x2="3" y2="12"/>
+                            <line x1="21" y1="12" x2="23" y2="12"/>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                        </svg>
+                    </div>
+                    <h3>Extreme Heat</h3>
+                    <p>Summer temperatures exceeding 50°C pose severe health risks to everyone exposed to outdoor conditions.</p>
+                    <div class="card-decoration"></div>
+                </div>
+                <div class="problem-card">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <h3>Outdoor Workers</h3>
+                    <p>Construction, delivery, and agricultural workers face daily exposure to dangerous heat conditions without proper monitoring.</p>
+                    <div class="card-decoration"></div>
+                </div>
+                <div class="problem-card">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Children & Elderly</h3>
+                    <p>Vulnerable populations are at highest risk for heat-related illnesses but often lack awareness of danger levels.</p>
+                    <div class="card-decoration"></div>
+                </div>
+                <div class="problem-card">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                    </div>
+                    <h3>Climate Change</h3>
+                    <p>Rising global temperatures are making heat waves more frequent, intense, and longer-lasting than ever before.</p>
+                    <div class="card-decoration"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Powerful Features</h2>
+                <p class="section-subtitle">Comprehensive protection through intelligent design</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card glass">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <circle cx="12" cy="12" r="6"/>
+                            <circle cx="12" cy="12" r="2"/>
+                        </svg>
+                    </div>
+                    <h3>Personal Heat Index</h3>
+                    <p>Calculates personalized heat risk using weather data, health profile, age, and activity level for accurate assessment.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                    </div>
+                    <h3>Smart Alerts</h3>
+                    <p>Sends proactive notifications before dangerous conditions occur, giving you time to prepare and take action.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3>Family Mode</h3>
+                    <p>Monitor elderly family members and children remotely, ensuring everyone stays safe during extreme heat.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                        </svg>
+                    </div>
+                    <h3>Worker Safety</h3>
+                    <p>Tracks outdoor exposure time and reminds workers about hydration intervals and rest breaks.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/>
+                            <line x1="8" y1="2" x2="8" y2="18"/>
+                            <line x1="16" y1="6" x2="16" y2="22"/>
+                        </svg>
+                    </div>
+                    <h3>Cool Point Map</h3>
+                    <p>Displays nearest cooling centers, shaded areas, and air-conditioned spaces for quick relief.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            <path d="M12 8v4"/>
+                            <path d="M12 16h.01"/>
+                        </svg>
+                    </div>
+                    <h3>SOS & Symptom Checker</h3>
+                    <p>Emergency assistance with automatic escalation to contacts and emergency services if needed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demo Section -->
+    <section id="demo" class="demo">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Interactive Demo</h2>
+                <p class="section-subtitle">Experience HARARA's intelligent risk assessment</p>
+            </div>
+            <div class="demo-container">
+                <div class="demo-controls">
+                    <h3>Adjust Parameters</h3>
+                    <div class="control-group">
+                        <label>
+                            <span>Temperature</span>
+                            <input type="range" id="temp" min="20" max="55" value="35" class="slider">
+                            <span class="value-display" id="temp-value">35°C</span>
+                        </label>
+                    </div>
+                    <div class="control-group">
+                        <label>
+                            <span>Humidity</span>
+                            <input type="range" id="humidity" min="10" max="100" value="60" class="slider">
+                            <span class="value-display" id="humidity-value">60%</span>
+                        </label>
+                    </div>
+                    <div class="control-group">
+                        <label>
+                            <span>Age</span>
+                            <input type="range" id="age" min="5" max="90" value="30" class="slider">
+                            <span class="value-display" id="age-value">30 years</span>
+                        </label>
+                    </div>
+                    <div class="control-group">
+                        <label>
+                            <span>Activity Level</span>
+                            <select id="activity" class="select-input">
+                                <option value="rest">Resting</option>
+                                <option value="light">Light Activity</option>
+                                <option value="moderate" selected>Moderate Activity</option>
+                                <option value="heavy">Heavy Activity</option>
+                            </select>
+                        </label>
+                    </div>
+                    <div class="control-group">
+                        <label>
+                            <span>Health Condition</span>
+                            <select id="health" class="select-input">
+                                <option value="healthy" selected>Healthy</option>
+                                <option value="respiratory">Respiratory Issues</option>
+                                <option value="cardiac">Heart Condition</option>
+                                <option value="diabetes">Diabetes</option>
+                                <option value="elderly">Elderly (>65)</option>
+                            </select>
+                        </label>
+                    </div>
+                    <div class="control-group">
+                        <label>
+                            <span>Location Type</span>
+                            <select id="location" class="select-input">
+                                <option value="indoor">Indoor (AC)</option>
+                                <option value="indoor-no-ac">Indoor (No AC)</option>
+                                <option value="outdoor-shade">Outdoor (Shade)</option>
+                                <option value="outdoor-sun" selected>Outdoor (Direct Sun)</option>
+                            </select>
+                        </label>
+                    </div>
+                    <button id="calculate-btn" class="btn btn-primary btn-full">Calculate Risk</button>
+                </div>
+                <div class="demo-result">
+                    <div class="result-card" id="result-card">
+                        <div class="result-header">
+                            <span class="result-label">Current Risk</span>
+                            <span class="result-status" id="risk-status">Moderate</span>
+                        </div>
+                        <div class="result-metric">
+                            <span class="metric-label">Personal Heat Index</span>
+                            <span class="metric-value" id="heat-index">38°</span>
+                        </div>
+                        <div class="risk-indicator" id="risk-indicator">
+                            <div class="indicator-bar"></div>
+                        </div>
+                        <div class="result-actions">
+                            <span class="actions-label">Recommended Actions</span>
+                            <ul class="actions-list" id="actions-list">
+                                <li>Stay hydrated</li>
+                                <li>Take regular breaks</li>
+                                <li>Monitor for symptoms</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">From data to protection in seconds</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>Weather API</h4>
+                        <p>Real-time weather data collection</p>
+                    </div>
+                </div>
+                <div class="timeline-connector"></div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>Environmental Analysis</h4>
+                        <p>Process temperature, humidity, UV index</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>Personal Information</h4>
+                        <p>User profile and health data</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>AI Heat Calculation</h4>
+                        <p>Advanced risk algorithm processing</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>Risk Assessment</h4>
+                        <p>Determine danger level and urgency</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>Smart Alert</h4>
+                        <p>Send personalized notification</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>Safety Recommendation</h4>
+                        <p>Actionable guidance for protection</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Vision Section -->
+    <section id="future" class="future">
+        <div class="world-map-bg"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Future Vision</h2>
+                <p class="section-subtitle">Building a safer tomorrow through innovation</p>
+            </div>
+            <div class="future-grid">
+                <div class="future-card">
+                    <div class="future-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 21h18"/>
+                            <path d="M5 21V7l8-4 8 4v14"/>
+                            <path d="M8 21v-2a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                        </svg>
+                    </div>
+                    <h3>Community Planning</h3>
+                    <p>Anonymous heat analytics to help urban planners design cooler, safer neighborhoods.</p>
+                </div>
+                <div class="future-card">
+                    <div class="future-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M2 12h20"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                    </div>
+                    <h3>UAE Weather Integration</h3>
+                    <p>Direct integration with national weather services for hyperlocal accuracy.</p>
+                </div>
+                <div class="future-card">
+                    <div class="future-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="10" rx="2"/>
+                            <circle cx="12" cy="5" r="2"/>
+                            <path d="M12 7v4"/>
+                            <line x1="8" y1="16" x2="8" y2="16"/>
+                            <line x1="16" y1="16" x2="16" y2="16"/>
+                        </svg>
+                    </div>
+                    <h3>AI Prediction</h3>
+                    <p>Machine learning models to predict heat waves days in advance.</p>
+                </div>
+                <div class="future-card">
+                    <div class="future-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                        </svg>
+                    </div>
+                    <h3>Healthcare Integration</h3>
+                    <p>Seamless connection with healthcare providers for at-risk patients.</p>
+                </div>
+                <div class="future-card">
+                    <div class="future-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                            <line x1="12" y1="9" x2="12" y2="13"/>
+                            <line x1="12" y1="17" x2="12.01" y2="17"/>
+                        </svg>
+                    </div>
+                    <h3>Emergency Response</h3>
+                    <p>Automatic alerts to emergency services during critical heat events.</p>
+                </div>
+                <div class="future-card">
+                    <div class="future-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="20" x2="18" y2="10"/>
+                            <line x1="12" y1="20" x2="12" y2="4"/>
+                            <line x1="6" y1="20" x2="6" y2="14"/>
+                        </svg>
+                    </div>
+                    <h3>Heat Analytics</h3>
+                    <p>Comprehensive data visualization for researchers and policymakers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile App Showcase -->
+    <section class="app-showcase">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mobile App</h2>
+                <p class="section-subtitle">Protection in your pocket, wherever you go</p>
+            </div>
+            <div class="phones-container">
+                <div class="phone-item phone-1">
+                    <div class="phone-frame">
+                        <div class="phone-screen">
+                            <div class="screen-content home-screen">
+                                <div class="screen-header">Home Dashboard</div>
+                                <div class="screen-body">
+                                    <div class="screen-heat-display">
+                                        <span class="screen-temp">38°</span>
+                                        <span class="screen-status">Moderate</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="phone-item phone-2">
+                    <div class="phone-frame">
+                        <div class="phone-screen">
+                            <div class="screen-content alert-screen">
+                                <div class="screen-header">Heat Alert</div>
+                                <div class="screen-body">
+                                    <div class="alert-icon-large">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                                            <line x1="12" y1="9" x2="12" y2="13"/>
+                                            <line x1="12" y1="17" x2="12.01" y2="17"/>
+                                        </svg>
+                                    </div>
+                                    <div class="alert-message">Extreme heat detected</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="phone-item phone-3">
+                    <div class="phone-frame">
+                        <div class="phone-screen">
+                            <div class="screen-content map-screen">
+                                <div class="screen-header">Cool Point Map</div>
+                                <div class="screen-body">
+                                    <div class="map-placeholder">
+                                        <div class="map-pin">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                                <circle cx="12" cy="10" r="3"/>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="phone-item phone-4">
+                    <div class="phone-frame">
+                        <div class="phone-screen">
+                            <div class="screen-content family-screen">
+                                <div class="screen-header">Family Monitoring</div>
+                                <div class="screen-body">
+                                    <div class="family-member">
+                                        <span class="member-name">Mom</span>
+                                        <span class="member-status safe">Safe</span>
+                                    </div>
+                                    <div class="family-member">
+                                        <span class="member-name">Dad</span>
+                                        <span class="member-status safe">Safe</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What People Say</h2>
+                <p class="section-subtitle">Trusted by those who need it most</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"HARARA saved my life during a construction project. The alerts gave me time to seek shelter before heat exhaustion set in."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                            </svg>
+                        </div>
+                        <div class="author-info">
+                            <span class="author-name">Ahmed Al-Rashid</span>
+                            <span class="author-role">Construction Worker</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"As a mother of two young children, I can finally relax knowing HARARA will alert me if conditions become dangerous for outdoor play."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                        </div>
+                        <div class="author-info">
+                            <span class="author-name">Fatima Hassan</span>
+                            <span class="author-role">Parent</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"This app fills a critical gap in public health. The personalized risk assessment is exactly what we've been waiting for."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="2" width="18" height="20" rx="2" ry="2"/>
+                                <line x1="12" y1="6" x2="12" y2="6"/>
+                                <line x1="12" y1="18" x2="12" y2="18"/>
+                                <line x1="8" y1="12" x2="16" y2="12"/>
+                            </svg>
+                        </div>
+                        <div class="author-info">
+                            <span class="author-name">Dr. Omar Khalil</span>
+                            <span class="author-role">Healthcare Professional</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Family Mode Section -->
+    <section class="family-mode">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Family Protection Mode</h2>
+                <p class="section-subtitle">Keep your entire family safe with real-time monitoring</p>
+            </div>
+            <div class="family-grid">
+                <!-- Family cards will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Worker Safety Section -->
+    <section class="worker-safety">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Worker Safety Dashboard</h2>
+                <p class="section-subtitle">Protect outdoor workers with comprehensive safety tools</p>
+            </div>
+            <div class="worker-dashboard">
+                <!-- Worker dashboard will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Cool Point Map Section -->
+    <section class="cool-point-map">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Cool Point Map</h2>
+                <p class="section-subtitle">Find nearby cooling locations instantly</p>
+            </div>
+            <div class="map-container">
+                <!-- Map will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Everything you need to know about HARARA</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How accurate is the heat index calculation?</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our heat index calculation uses advanced algorithms that factor in temperature, humidity, UV index, wind speed, and personal factors like age, health conditions, and activity level. It's based on meteorological standards and medical research.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Does HARARA work offline?</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! HARARA caches weather data and can provide basic alerts offline. However, for the most accurate real-time updates, an internet connection is recommended.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How does family monitoring work?</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Family members can opt-in to share their location and risk status. You'll receive alerts if any family member enters a high-risk area or experiences dangerous heat conditions.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is my data private and secure?</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. We use end-to-end encryption for all data transmission. Your location and health information are never shared with third parties. You have full control over your data and can delete it at any time.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What happens during an emergency?</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>In an emergency, HARARA can automatically contact emergency services with your location and condition. You can also manually trigger SOS alerts that notify your designated emergency contacts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOS Button (Floating) -->
+    <button class="sos-button" aria-label="Emergency SOS">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+            <line x1="12" y1="9" x2="12" y2="13"/>
+            <line x1="12" y1="17" x2="12.01" y2="17"/>
+        </svg>
+        <span>SOS</span>
+    </button>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span class="stat-number" data-target="50">0</span>
+                    <span class="stat-unit">°C+</span>
+                    <span class="stat-description">Maximum Summer Temperature</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number" data-target="1">0</span>
+                    <span class="stat-unit">M+</span>
+                    <span class="stat-description">Potential Users</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number" data-target="24">0</span>
+                    <span class="stat-unit">/7</span>
+                    <span class="stat-description">Monitoring</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number" data-target="100">0</span>
+                    <span class="stat-unit">%</span>
+                    <span class="stat-description">Privacy First</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Join us in making the world safer</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Team HARARA</h3>
+                    <p>School Innovation Project</p>
+                    <div class="contact-links">
+                        <a href="mailto:team@harara.app" class="contact-link">
+                            <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            team@harara.app
+                        </a>
+                        <a href="mailto:team@harara.app" class="contact-link">
+                            <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                            @harara_app
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 9a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/>
+                            <path d="M12 3v1"/>
+                            <path d="M12 20v1"/>
+                            <path d="M3 12h1"/>
+                            <path d="M20 12h1"/>
+                            <path d="M5.6 5.6l.7.7"/>
+                            <path d="M17.7 17.7l.7.7"/>
+                            <path d="M5.6 18.4l.7-.7"/>
+                            <path d="M17.7 6.3l.7-.7"/>
+                        </svg>
+                        <span class="logo-text">HARARA</span>
+                    </div>
+                    <p>Heat Awareness, Risk Alert & Response App</p>
+                    <p class="footer-note">Developed for School Innovation Project</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-link-group">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#demo">Demo</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-link-group">
+                        <h4>Project</h4>
+                        <ul>
+                            <li><a href="#problem">Problem</a></li>
+                            <li><a href="#how-it-works">How It Works</a></li>
+                            <li><a href="#future">Future Vision</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-link-group">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="mailto:team@harara.app" class="footer-link">Email Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Made with ❤️ by Team HARARA</p>
+                <p>© 2024 HARARA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
